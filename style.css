@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    background: #0d1117;
+    color: #e6edf3;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 0;
+}
+
+.title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    width: 300px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #30363d;
+    background: #161b22;
+    color: #fff;
+}
+
+.search-box button {
+    padding: 10px 15px;
+    background: #238636;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.search-box button:hover {
+    background: #2ea043;
+}
+
+.error {
+    background: #ff4d4d;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.count {
+    text-align: center;
+    background: #161b22;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.hidden {
+    display: none;
+}
+
+.table-wrapper {
+    max-height: 500px;     /* SCROLLER ENABLED */
+    overflow-y: auto;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #21262d;
+}
+
+thead th {
+    padding: 12px;
+    position: sticky;
+    top: 0;
+    background: #21262d;
+}
+
+tbody tr:nth-child(even) {
+    background: #161b22;
+}
+
+tbody tr:nth-child(odd) {
+    background: #0d1117;
+}
+
+td, th {
+    padding: 12px;
+    border-bottom: 1px solid #30363d;
+}
+
+tbody tr:hover {
+    background: #30363d;
+}
